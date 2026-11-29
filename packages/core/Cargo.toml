@@ -1,0 +1,28 @@
+[package]
+name = "flows-core"
+version = "0.1.0"
+edition = "2024"
+description = "A small Git-polling CI/CD runner"
+
+[dependencies]
+aes-gcm = "0.11.1"
+flows-kv = { path = "../kv" }
+flows-node = { path = "../node" }
+flows-di = { path = "../di" }
+flows-database = { path = "../database" }
+flows-docker = { path = "../docker" }
+flows-publisher = { path = "../publisher" }
+flows-scheduler = { path = "../scheduler" }
+tokio = { workspace = true, features = ["fs", "sync"] }
+anyhow.workspace = true
+async-trait.workspace = true
+uuid = { workspace = true, features = ["serde"] }
+argon2 = "0.6.0"
+base64 = "0.23.1"
+jsonwebtoken = { version = "11.1", default-features = false, features = ["aws_lc_rs"] }
+serde.workspace = true
+chrono = { version = "0.4", default-features = false, features = ["clock"] }
+thiserror.workspace = true
+getrandom = "0.4"
+serde_json.workspace = true
+url = "2"

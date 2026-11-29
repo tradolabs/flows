@@ -1,0 +1,15 @@
+**
+!Cargo.toml
+!Cargo.lock
+!apps/
+!apps/**
+!packages/
+!packages/**
+!plugins/
+!plugins/**
+!nginx.conf
+**/node_modules
+**/dist
+**/.env
+**/.env.*
+!**/.env.example

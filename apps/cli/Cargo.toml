@@ -1,0 +1,16 @@
+[package]
+name = "flows-cli"
+version = "0.1.0"
+edition = "2024"
+description = "Reset the Flows admin password"
+
+[[bin]]
+name = "flows"
+path = "src/main.rs"
+
+[dependencies]
+anyhow.workspace = true
+flows-core = { path = "../../packages/core" }
+tokio.workspace = true
+dotenvy = "0.15.7"
+clap = { version = "4", features = ["derive"] }

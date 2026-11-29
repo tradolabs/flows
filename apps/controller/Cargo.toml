@@ -1,0 +1,21 @@
+[package]
+name = "flows-controller"
+version = "0.1.0"
+edition = "2024"
+description = "Foreground controller for Flows"
+
+[dependencies]
+flows-node = { path = "../../packages/node", default-features = false }
+anyhow.workspace = true
+flows-database = { path = "../../packages/database" }
+flows-core = { path = "../../packages/core" }
+uuid = { workspace = true, features = ["serde"] }
+tokio = { workspace = true, features = ["sync"] }
+axum = { version = "0.8", default-features = false, features = ["http1", "json", "query", "tokio"] }
+jsonwebtoken = { version = "11.1", default-features = false, features = ["aws_lc_rs"] }
+dotenvy = "0.15.7"
+serde.workspace = true
+thiserror.workspace = true
+tower-http = { version = "0.6", features = ["cors"] }
+serde_json.workspace = true
+validator = { version = "0.21", features = ["derive"] }

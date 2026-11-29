@@ -1,0 +1,18 @@
+[package]
+name = "flows-node"
+version.workspace = true
+edition = "2024"
+
+[features]
+default = ["host"]
+host = ["dep:flows-docker", "dep:flows-kv", "dep:uuid", "dep:tokio"]
+
+[dependencies]
+flows-docker = { path = "../docker", optional = true }
+flows-kv = { path = "../kv", optional = true }
+serde.workspace = true
+
+anyhow.workspace = true
+serde_json.workspace = true
+uuid = { workspace = true, optional = true }
+tokio = { workspace = true, features = ["process", "io-util", "sync", "time"], optional = true }

@@ -1,0 +1,9 @@
+[package]
+name = "flows-git"
+version = "0.1.0"
+edition = "2024"
+description = "Git operations and credential handling for Flows"
+
+[dependencies]
+git2 = { version = "0.21", features = ["https"] }
+thiserror.workspace = true

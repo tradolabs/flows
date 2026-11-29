@@ -1,0 +1,19 @@
+[package]
+name = "flows-plugins-kubectl"
+version.workspace = true
+edition = "2024"
+autolib = false
+
+[[bin]]
+name = "flows-plugins-kubectl"
+path = "src/lib.rs"
+
+[dependencies]
+anyhow.workspace = true
+flows-git = { path = "../../packages/git" }
+flows-plugins-repository = { path = "../repository" }
+flows-node = { path = "../../packages/node", default-features = false }
+serde.workspace = true
+serde_json.workspace = true
+sha2 = "0.10"
+tempfile = "3"

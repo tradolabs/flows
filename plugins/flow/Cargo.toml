@@ -1,0 +1,18 @@
+[package]
+name = "flows-plugins-flow"
+version.workspace = true
+edition = "2024"
+autolib = false
+
+[[bin]]
+name = "flows-plugins-flow"
+path = "src/lib.rs"
+
+[dependencies]
+anyhow.workspace = true
+flows-git = { path = "../../packages/git" }
+flows-node = { path = "../../packages/node", default-features = false }
+serde.workspace = true
+serde_json.workspace = true
+serde_yaml_ng = "0.10.0"
+flows-plugins-repository = { path = "../repository" }

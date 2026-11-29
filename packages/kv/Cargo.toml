@@ -1,0 +1,9 @@
+[package]
+name = "flows-kv"
+version.workspace = true
+edition = "2024"
+description = "Embedded key-value storage for Flows"
+
+[dependencies]
+redb = "4"
+thiserror.workspace = true

@@ -1,0 +1,5 @@
+mod plugin;
+
+fn main() -> std::process::ExitCode {
+    flows_node::sdk::run::<plugin::Repository>()
+}

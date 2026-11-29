@@ -1,0 +1,13 @@
+[package]
+name = "flows-webhook"
+version = "0.1.0"
+edition = "2024"
+description = "Webhook verification and event parsing for Flows"
+
+[dependencies]
+hex = "0.4"
+hmac = "0.13"
+http = "1"
+serde.workspace = true
+serde_json.workspace = true
+sha2 = "0.11"

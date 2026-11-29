@@ -1,0 +1,12 @@
+[package]
+name = "flows-scheduler"
+version.workspace = true
+edition = "2024"
+description = "Cron scheduling for Flows"
+
+[dependencies]
+futures-util = "0.3"
+thiserror.workspace = true
+tokio = { workspace = true, features = ["sync"] }
+tokio-cron-scheduler = "0.15"
+uuid.workspace = true

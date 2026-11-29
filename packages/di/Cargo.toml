@@ -1,0 +1,9 @@
+[package]
+name = "flows-di"
+version.workspace = true
+edition = "2024"
+description = "A minimal type-based dependency container"
+
+[dependencies]
+flows-di-macros = { path = "../di-macros" }
+thiserror.workspace = true
